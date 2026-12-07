@@ -1,8 +1,8 @@
 import java.util.Properties
 
 plugins {
-    kotlin("multiplatform") version "2.4.21"
-    id("com.android.kotlin.multiplatform.library") version "9.5.2"
+    kotlin("multiplatform") version "2.5.0"
+    id("com.android.kotlin.multiplatform.library") version "9.5.3"
 }
 val releaseProperties =
     Properties().apply {
